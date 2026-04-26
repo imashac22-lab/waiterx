@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WaiterX - Autonomous Robotic Waiter System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="#home" class="logo" style="display: flex; align-items: center; text-decoration: none;">
+            <img src="Picture 1.png" alt="WaiterX Logo" style="height: 80px; margin-right: 15px;">
+            WaiterX
+        </a>
+        <nav class="nav-container" style="display: flex; align-items: center; gap: 2rem;">
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-item active">Home</a></li>
+                <li><a href="#domain" class="nav-item">Domain</a></li>
+                <li><a href="#milestones" class="nav-item">Milestones</a></li>
+                <li><a href="#documents" class="nav-item">Documents</a></li>
+                <li><a href="#about" class="nav-item">About Us</a></li>
+                <li><a href="#contact" class="btn-outline nav-item">Contact Us</a></li>
+            </ul>
+            <div class="search-container">
+                <input type="text" id="site-search" placeholder="Search..." class="search-input">
+                <button class="search-btn">🔍</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Autonomous <span class="highlight">Robotic</span> Waiter System</h1>
+                <p>Welcome to WaiterX! Our CDAP research project focuses on an innovative autonomous robotic waiter
+                    system with IoT-based communication specifically designed for smart dining environments.</p>
+                <div class="cta-group">
+                    <a href="#domain" class="btn-primary">Explore Project</a>
+                    <a href="#documents" class="btn-secondary">View Documents</a>
+                </div>
+            </div>
+            <div class="hero-graphics">
+                <div class="glass-card">
+                    <div class="pulse-ring"></div>
+                    <div class="data-row"><span>Navigation</span><span>Autonomous</span></div>
+                    <div class="data-row"><span>Connectivity</span><span>IoT-Based</span></div>
+                    <div class="data-row"><span>Environment</span><span>Smart Dining</span></div>
+                </div>
+                <div class="abstract-shape"></div>
+            </div>
+        </section>
+        <!-- Domain Section -->
+        <section id="domain" class="domain-area py-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Project Domain</h2>
+                    <p>Understanding the theoretical foundations and structural approach that make WaiterX possible.
+                        (Placeholder description)</p>
+                </div>
+                <div class="domain-tabs-container">
+                    <div class="tab-sidebar">
+                        <button class="tab-btn active" data-target="tab-gap">
+                            <span class="tab-icon">1</span> Research Gap
+                        </button>
+                        <button class="tab-btn" data-target="tab-problem">
+                            <span class="tab-icon">2</span> Research Problem
+                        </button>
+                        <button class="tab-btn" data-target="tab-objectives">
+                            <span class="tab-icon">3</span> Research Objectives
+                        </button>
+                        <button class="tab-btn" data-target="tab-methodology">
+                            <span class="tab-icon">4</span> Methodology
+                        </button>
+                        <button class="tab-btn" data-target="tab-technologies">
+                            <span class="tab-icon">5</span> Technologies Used
+                        </button>
+                    </div>
+
+                    <div class="tab-content-area">
+                        <!-- Research Gap -->
+                        <div id="tab-gap" class="tab-panel active">
+                            <h3>Research Gap</h3>
+                            <p>While multi-robot systems have been explored in warehouse, industrial, and limited
+                                hospitality contexts, there remains a significant lack of integrated, low-cost IoT
+                                frameworks that support conflict-free multi-robot coordination, real-time inter-robot
+                                communication, and autonomous service delivery within restaurant environments. Existing
+                                approaches depend on expensive hardware such as LiDAR and SLAM, cloud-based
+                                architectures prone to latency, and single-function designs that lack cooperative
+                                decision-making. Furthermore, current systems fail to combine customer engagement, food
+                                delivery, live video transparency, and table management into a unified solution, while
+                                TinyML-based edge frameworks remain constrained by rigid object detection, static
+                                environment assumptions, and limited scalability across multi-table settings. This study
+                                addresses these gaps by proposing a low-cost, MQTT-based, decentralized multi-robot
+                                system using ESP32 microcontrollers, capable of real-time conflict-free navigation,
+                                coordinated service delivery, and edge-based environmental awareness without reliance on
+                                cloud infrastructure or high-cost sensing equipment.</p>
+                        </div>
+
+                        <!-- Research Problem -->
+                        <div id="tab-problem" class="tab-panel">
+                            <h3>Research Problem</h3>
+                            <p>Current smart restaurant systems remain fragmented and incomplete, relying on cloud-based
+                                platforms that introduce latency and privacy concerns while lacking unified integration
+                                of ordering, navigation, and service functions. Multi-robot deployments suffer from
+                                centralized control bottlenecks and computationally expensive path conflict resolution
+                                methods unsuitable for small-scale environments. Critical gaps persist at the payment
+                                and table management stages, where human intervention continues to disrupt end-to-end
+                                automation. There is therefore a pressing need for a decentralized, IoT-enabled
+                                multi-robot orchestration system that unifies conflict-free navigation, dynamic task
+                                allocation, autonomous payment processing, and real-time customer interaction into a
+                                single cohesive platform for fully autonomous smart restaurant operation.</p>
+                        </div>
+
+                        <!-- Research Objectives -->
+                        <div id="tab-objectives" class="tab-panel">
+                            <h3>Research Objectives</h3>
+                            <h4 style="margin-top: 15px; margin-bottom: 10px;">Main Objective</h4>
+                            <p>To design and implement an integrated smart restaurant automation system that enhances
+                                the overall dining experience through autonomous multi-robot customer guidance,
+                                IoT-enabled real-time order processing, AI-driven personalised meal recommendation with
+                                face recognition, and automated end-of-dining payment and table management.</p>
+                            <h4 style="margin-top: 15px; margin-bottom: 10px;">Specific Objectives</h4>
+                            <ul style="padding-left: 20px; text-align: left;">
+                                <li style="margin-bottom: 8px;">To design a line-following navigation system using a
+                                    five-sensor infrared array with PID control and develop a real-time conflict-free
+                                    coordination mechanism through an MQTT broker hosted on a Raspberry Pi, ensuring
+                                    only one robot occupies the shared track at a time while enabling autonomous
+                                    customer greeting via PIR and ultrasonic sensors.</li>
+                                <li style="margin-bottom: 8px;">To develop a web-based ordering platform using the MERN
+                                    stack with real-time order transmission via MQTT to the Raspberry Pi central unit,
+                                    and to integrate a kitchen display interface, optional live meal preparation
+                                    streaming, and a robot-mounted order display for seamless communication across all
+                                    system components.</li>
+                                <li style="margin-bottom: 8px;">To build a real-time face recognition pipeline using
+                                    MTCNN and FaceNet with cosine similarity matching, and to develop a hybrid meal
+                                    recommendation engine combining content-based filtering, collaborative filtering,
+                                    popularity ranking, and recency weighting to deliver personalised suggestions for
+                                    both new and returning customers.</li>
+                                <li>To implement an autonomous end-of-dining workflow on the ESP32-CAM using a
+                                    five-state finite state machine that manages QR-code payment simulation, AI-based
+                                    table debris detection via Edge Impulse, and robotic arm table cleaning coordinated
+                                    through UART serial communication with an Arduino UNO, with a fail-safe rechecking
+                                    loop and real-time IoT dashboard for staff monitoring.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Methodology -->
+                        <div id="tab-methodology" class="tab-panel">
+                            <h3>Methodology</h3>
+                            <p>The proposed system is a multi-module smart restaurant automation framework that
+                                integrates four subsystems to streamline the entire dining experience. Upon customer
+                                arrival, a PIR sensor triggers the robot coordination subsystem while a face recognition
+                                pipeline using MTCNN and FaceNet identifies registered customers through cosine
+                                similarity matching. The master robot, running on an ESP32 microcontroller, receives the
+                                detection signal and dispatches the nearest available slave robot to guide the customer
+                                to their table, with all inter-robot communication managed through an MQTT broker hosted
+                                on a Raspberry Pi and a mutex turn-taking mechanism preventing navigation conflicts.
+                                Once seated, customers place orders through a MERN stack web application, which
+                                publishes order data via MQTT to the Raspberry Pi for processing and forwarding to the
+                                kitchen display, with order details simultaneously synchronised onto the robot's onboard
+                                display. A hybrid recommendation engine then generates personalised meal suggestions by
+                                combining content-based filtering, item-item collaborative filtering, popularity-based
+                                ranking, and recency weighting at weights of 45%, 30%, 15%, and 10% respectively.
+                                Finally, the end-of-dining workflow is governed by a five-state finite state machine on
+                                the ESP32-CAM, progressing through customer scan, AI inference, and payment, before
+                                commanding an Arduino UNO to execute the physical arm sequence and reset the system for
+                                the next customer.</p>
+                        </div>
+
+                        <!-- Technologies Used -->
+                        <div id="tab-technologies" class="tab-panel">
+                            <h3>Technologies Used</h3>
+                            <div style="overflow-x: auto; margin-top: 1.2rem;">
+                                <table style="width: 100%; border-collapse: collapse; font-size: 0.95rem;">
+                                    <thead>
+                                        <tr style="border-bottom: 2px solid rgba(0, 180, 216, 0.4);">
+                                            <th
+                                                style="text-align: left; padding: 10px 16px; color: var(--accent, #00b4d8); font-weight: 700; width: 35%;">
+                                                Category</th>
+                                            <th
+                                                style="text-align: left; padding: 10px 16px; color: var(--accent, #00b4d8); font-weight: 700;">
+                                                Technologies</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.08);">
+                                            <td style="padding: 12px 16px; font-weight: 600;">Microcontrollers &amp; SBC
+                                            </td>
+                                            <td style="padding: 12px 16px;">ESP32, ESP32-CAM, Raspberry Pi 4, Arduino
+                                                UNO</td>
+                                        </tr>
+                                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.08);">
+                                            <td style="padding: 12px 16px; font-weight: 600;">Sensors</td>
+                                            <td style="padding: 12px 16px;">HC-SR04 Ultrasonic, HC-SR501 PIR, IR Sensor
+                                                Array (5-channel), DS18B20 Temperature</td>
+                                        </tr>
+                                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.08);">
+                                            <td style="padding: 12px 16px; font-weight: 600;">Actuators &amp; Motor
+                                                Control</td>
+                                            <td style="padding: 12px 16px;">N20 Gear Motors, L298N Motor Driver, SG90
+                                                Micro Servos, PCA9685 PWM Driver</td>
+                                        </tr>
+                                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.08);">
+                                            <td style="padding: 12px 16px; font-weight: 600;">Communication</td>
+                                            <td style="padding: 12px 16px;">MQTT, Wi-Fi (IEEE 802.11), UART, HTTP/MJPEG
+                                                Streaming, OneWire, NTP</td>
+                                        </tr>
+                                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.08);">
+                                            <td style="padding: 12px 16px; font-weight: 600;">Frontend</td>
+                                            <td style="padding: 12px 16px;">React.js, HTML/CSS/JavaScript, QR Code</td>
+                                        </tr>
+                                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.08);">
+                                            <td style="padding: 12px 16px; font-weight: 600;">Backend</td>
+                                            <td style="padding: 12px 16px;">Node.js, Express.js, MongoDB, Python</td>
+                                        </tr>
+                                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.08);">
+                                            <td style="padding: 12px 16px; font-weight: 600;">AI &amp; Computer Vision
+                                            </td>
+                                            <td style="padding: 12px 16px;">MTCNN, FaceNet, Edge Impulse (MobileNetV1),
+                                                Cosine Similarity Matching</td>
+                                        </tr>
+                                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.08);">
+                                            <td style="padding: 12px 16px; font-weight: 600;">Recommendation System</td>
+                                            <td style="padding: 12px 16px;">Content-based Filtering, Collaborative
+                                                Filtering, Popularity Ranking, Recency Weighting</td>
+                                        </tr>
+                                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.08);">
+                                            <td style="padding: 12px 16px; font-weight: 600;">Middleware &amp; Cloud
+                                            </td>
+                                            <td style="padding: 12px 16px;">Mosquitto MQTT Broker, Firebase Realtime
+                                                Database</td>
+                                        </tr>
+                                        <tr>
+                                            <td style="padding: 12px 16px; font-weight: 600;">Development Tools</td>
+                                            <td style="padding: 12px 16px;">Arduino IDE, PlatformIO, ESP-IDF</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Milestones Section -->
+        <section id="milestones" class="milestones-area py-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Project Milestones</h2>
+                    <p>Select an assessment from the dropdown menu to view its details, timeline, and allocated marks.
+                    </p>
+                </div>
+
+                <div class="milestone-container">
+                    <div class="milestone-selector">
+                        <label for="milestone-dropdown">Choose Assessment:</label>
+                        <select id="milestone-dropdown" class="custom-select">
+                            <option value="proposal">Project Proposal</option>
+                            <option value="pp1">Progress Presentation-1</option>
+                            <option value="pp2">Progress Presentation-2</option>
+                            <option value="final">Final Assessment</option>
+                            <option value="viva">Viva</option>
+                        </select>
+                    </div>
+
+                    <div class="milestone-details-card" id="milestone-content">
+                        <!-- Content will be injected by JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Documents Section -->
+        <section id="documents" class="documents-area py-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Project Documents</h2>
+                    <p>Access our project records, including finalized documents and upcoming pending files.</p>
+                </div>
+
+                <div class="doc-grid">
+                    <!-- Project Charter -->
+                    <div class="doc-item status-completed">
+                        <div class="doc-icon">📄</div>
+                        <div class="doc-info">
+                            <h3>Project Charter</h3>
+                            <span class="status-badge">Completed</span>
+                        </div>
+                        <a href="#" class="btn-outline doc-link">View Document</a>
+                    </div>
+
+                    <!-- Proposal Documents Dropdown -->
+                    <div class="doc-item status-completed"
+                        style="flex-direction: column; align-items: stretch; gap: 1rem;">
+                        <div style="display: flex; align-items: center; gap: 1.5rem;">
+                            <div class="doc-icon">📄</div>
+                            <div class="doc-info">
+                                <h3>Proposal Documents</h3>
+                                <span class="status-badge">Completed</span>
+                            </div>
+                        </div>
+                        <select id="proposal-dropdown" class="custom-select"
+                            style="width: 100%; background-color: rgba(6, 25, 46, 0.8); color: white;"
+                            onchange="document.getElementById('proposal-download-btn').href = this.value">
+                            <option value="IT22179562_RP_PROPOSAL_REPORT.pdf">IT22179562 Proposal</option>
+                            <option value="IT22323798 proposal report new.pdf">IT22323798 Proposal</option>
+                            <option value="IT22601438 Proposal Report.pdf">IT22601438 Proposal</option>
+                            <option value="Proposal_Report_IT22603272 (2).pdf">IT22603272 Proposal</option>
+                        </select>
+                        <a href="IT22179562_RP_PROPOSAL_REPORT.pdf" id="proposal-download-btn" target="_blank"
+                            class="btn-outline doc-link" style="text-align: center; margin-top: auto;">View Document</a>
+                    </div>
+
+                    <!-- Check List Documents -->
+                    <div class="doc-item status-completed">
+                        <div class="doc-icon">📝</div>
+                        <div class="doc-info">
+                            <h3>Check List Documents</h3>
+                            <span class="status-badge">Completed</span>
+                        </div>
+                        <a href="25-26J-019_DD.pdf" target="_blank" class="btn-outline doc-link">View Document</a>
+                    </div>
+
+                    <!-- Final Document -->
+                    <div class="doc-item status-pending">
+                        <div class="doc-icon">📁</div>
+                        <div class="doc-info">
+                            <h3>Final Document</h3>
+                            <p class="sub-text">Includes main doc + 4 supplementary docs</p>
+                            <span class="status-badge pending">Pending</span>
+                        </div>
+                        <a href="#" class="btn-outline doc-link disabled">Coming Soon</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="about-area py-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Meet the Team</h2>
+                    <p>The brilliant minds behind the WaiterX autonomous robotic system.</p>
+                </div>
+
+                <div class="team-grid">
+                    <!-- Team Member 1 -->
+                    <div class="team-card">
+                        <div class="team-photo">
+                            <img src="Picture 1.jpg?v=3" alt="Member 1">
+                        </div>
+                        <div class="team-info">
+                            <h3>Chamudi E.A.I</h3>
+                            <p class="role">Group Leader</p>
+                            <p class="email">it22603272@my.sliit.lk</p>
+                        </div>
+                    </div>
+
+                    <!-- Team Member 2 -->
+                    <div class="team-card">
+                        <div class="team-photo">
+                            <img src="Picture 2.jpg?v=3" alt="Member 2">
+                        </div>
+                        <div class="team-info">
+                            <h3>Pathirana G.P.Y.L</h3>
+                            <p class="email">it22601438@my.sliit.lk</p>
+                        </div>
+                    </div>
+
+                    <!-- Team Member 3 -->
+                    <div class="team-card">
+                        <div class="team-photo">
+                            <img src="Picture 3.png?v=2" alt="Member 3">
+                        </div>
+                        <div class="team-info">
+                            <h3>Siriwardana I.D.N.K</h3>
+                            <p class="email">it22323798@my.sliit.lk</p>
+                        </div>
+                    </div>
+
+                    <!-- Team Member 4 -->
+                    <div class="team-card">
+                        <div class="team-photo">
+                            <img src="Picture 4.png?v=2" alt="Member 4">
+                        </div>
+                        <div class="team-info">
+                            <h3>Senarathne H.D.M</h3>
+                            <p class="email">it22179562@my.sliit.lk</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Us Section -->
+        <section id="contact" class="contact-area py-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Contact Us</h2>
+                    <p>Have questions about WaiterX? Reach out to our team via the details below or send us a message
+                        directly.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Get in Touch</h3>
+                        <p>We are always open to discuss the project, potential integrations, or academic inquiries.</p>
+
+                        <div class="info-item">
+                            <div class="info-icon">📍</div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Faculty of Computing, Sri Lanka Institute of Information Technology</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">📞</div>
+                            <div>
+                                <h4>Phone Numbers</h4>
+                                <p>+94 706512738</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">✉️</div>
+                            <div>
+                                <h4>Email Addresses</h4>
+                                <p>waiterx@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper">
+                        <h3>Send a Message</h3>
+                        <form class="contact-form" action="#" method="POST">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" placeholder="Inquiry about CDAP Project"
+                                    required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Write your message here..."
+                                    required></textarea>
+                            </div>
+                            <button type="submit" class="btn-primary"
+                                style="width: 100%; border: none; cursor: pointer;">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Navigation utility: Back To Top -->
+    <a href="#home" id="backToTop" class="back-to-top" title="Return to Top">↑</a>
+
+    <script src="script.js?v=5"></script>
+</body>
+
+</html>
